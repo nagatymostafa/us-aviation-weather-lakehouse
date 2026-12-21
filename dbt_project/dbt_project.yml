@@ -1,0 +1,17 @@
+name: "aviation_dwh"
+version: "1.0.0"
+profile: "aviation_dwh"
+
+model-paths: ["models"]
+test-paths: ["tests"]
+target-path: "target"
+clean-targets: ["target", "dbt_packages"]
+
+flags:
+  dbt_sqlserver_use_dbt_transactions: true
+
+models:
+  aviation_dwh:
+    gold:
+      +schema: gold
+      +materialized: table
