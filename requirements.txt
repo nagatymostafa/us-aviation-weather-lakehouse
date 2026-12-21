@@ -1,0 +1,18 @@
+# Warehouse & Modeling
+dbt-core>=1.12.0
+dbt-sqlserver[mssql]>=1.12.0
+
+# Ingestion, Storage & Utilities
+boto3>=1.35.0
+requests>=2.32.0
+python-dotenv>=1.0.1
+structlog>=24.4.0
+
+# Lightweight Processing & Lakehouse
+duckdb>=1.1.0
+polars>=1.15.0
+deltalake>=0.22.0
+
+# Engineering Quality & Testing
+pytest>=8.3.0
+ruff>=0.8.0
